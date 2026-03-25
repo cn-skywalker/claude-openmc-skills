@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Read(//e/docker_code/openmc-octree-module/openmc/docs/**)",
+      "Read(//e/docker_code/openmc-octree-module/openmc/examples/**)"
+    ]
+  }
+}
